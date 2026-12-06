@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="JaeJun Lee — Platform, Cloud Security & AI Systems Engineer" src="./assets/banner-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/github-profile/swiss-grid-dark-1500x400.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banners/github-profile/swiss-grid-light-1500x400.png" />
+  <img alt="JaeJun Lee" src="./assets/banners/github-profile/swiss-grid-light-1500x400.png" width="100%" />
 </picture>
 
 <br />
