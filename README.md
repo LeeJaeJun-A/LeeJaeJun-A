@@ -1,11 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/github-profile/swiss-grid-dark-1500x400.png" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banners/github-profile/swiss-grid-light-1500x400.png" />
-  <img alt="JaeJun Lee" src="./assets/banners/github-profile/swiss-grid-light-1500x400.png" width="100%" />
-</picture>
-
-<br />
-
 Focused on cloud-native infrastructure, DevOps/Kubernetes platforms, cloud security automation, and applied AI systems (Knowledge Graphs & MCP).
 
 [LinkedIn](https://www.linkedin.com/in/jaejun-lee-39b169215) · [sjaqjnjs@gmail.com](mailto:sjaqjnjs@gmail.com)
