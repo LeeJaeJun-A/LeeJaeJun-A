@@ -34,4 +34,4 @@ Focused on cloud-native infrastructure, DevOps/Kubernetes platforms, cloud secur
 ### Credentials & Recognition
 - **Certifications:** AWS Certified Solutions Architect – Professional · Certified Kubernetes Administrator (CKA)
 - **Awards:** 1st Place, SoftBank Hackathon 2025 · Bronze Medal (Top 5.8%), Kaggle RSNA 2026
-- **Community & Education:** Kubernetes & OpenStack i18n Contributor · B.S. in Software, Sungkyunkwan University (GPA 4.0/4.5, Dean's List)
+- **Community & Education:** Cloud Club 10th, B.S. in Software, Sungkyunkwan University (GPA 4.0/4.5, Dean's List)
